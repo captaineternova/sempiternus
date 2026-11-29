@@ -348,6 +348,8 @@ margin: 0px !important;
 
 .post-yn:after, .firma-yn:after {content: "";display:block;width: 100%;height: 300px; background: linear-gradient(90deg, var(--acentoo), var(--acento));position: relative;}
 
+.post-yn:alfter {margin-top:10px;}
+
 .post-yn {width: 480px;margin: 0 auto;background: var(--bg3);border: 1px solid var(--gr4);border-radius: 20px;position: relative;overflow: hidden;} 
 
 .post-yn p i {color:var(--acentoo);} 
