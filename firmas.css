@@ -359,7 +359,7 @@ margin: 0px !important;
 .post-yn p {box-sizing: border-box;padding: 25px;text-align: justify;hyphens: auto;font-size:14px;margin-bottom:10px;}
 
 .post-yn strong, .post-yn a, .post-yn strong i, .post-yn i strong {-webkit-background-clip: text !important;-webkit-text-fill-color: transparent !important;background: -webkit-linear-gradient(60deg,var(--acentoo), var(--acento));} 
-.post-yn p {font-family: Poppins;text-align: justify;padding: 30px;line-height: 18px;margin-bottom: -180px;} 
+.post-yn p {font-family: Poppins;text-align: justify;padding: 30px;line-height: 18px;margin-bottom: -175px;} 
 
 .post-yn b {font: 70px Mrs Saint Delafield;position: absolute;right: 30px;color: var(--gr2) !important;width: 80%;line-height: 20px;text-align: right;} 
 
