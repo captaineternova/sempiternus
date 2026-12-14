@@ -198,8 +198,8 @@ font-family: 'Poppins';
 }
 
 .post-rl dl.codebox.hidecode, .post-yn dl.codebox.hidecode, .post-hs dl.codebox.hidecode {
-font-size: 14px;
-margin: 80px 22px 0px;
+font-size: 16px;
+margin: 80px auto 0px;
 display: block;
 text-align: justify;
 }
@@ -356,6 +356,11 @@ margin: 0px !important;
 .post-yn p i {color:var(--acentoo);} 
 
 .post-yn h4 {box-sizing: border-box;padding: 30px;display: flex;justify-content: space-between;align-items: center;border-bottom: 1px dashed var(--gr4);} 
+
+.day .post-yn, 
+.day .post-yn h4 {
+   border-color: var(--gr3) !important;
+}
 
 .post-yn p {box-sizing: border-box;padding: 25px;text-align: justify;hyphens: auto;font-size:14px;margin-bottom:10px;}
 
