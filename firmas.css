@@ -193,12 +193,13 @@ color: var(--accent);
 
 .post-rl .codebox.hidecode dd, .post-yn .codebox.hidecode dd, .post-hs .codebox.hidecode dd {
 line-height: 18px;
+font-size: 16px;
 font-family: 'Poppins';
 
 }
 
 .post-rl dl.codebox.hidecode, .post-yn dl.codebox.hidecode, .post-hs dl.codebox.hidecode {
-font-size: 16px;
+font-size: 16px !important;
 margin: 80px -15px 0px;
 display: block;
 text-align: justify;
