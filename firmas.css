@@ -199,7 +199,7 @@ font-family: 'Poppins';
 }
 
 .post-rl dl.codebox.hidecode, .post-yn dl.codebox.hidecode, .post-hs dl.codebox.hidecode {
-font-size: 15px;
+font-size: 14px;
 margin: 80px auto 0px;
 display: block;
 text-align: justify;
@@ -312,9 +312,20 @@ color:var(--wt1);
 
 .post-rl p i {color:var(--accent);} 
 
-.post-rl:after, .firma-rl:after {background: linear-gradient(90deg, var(--accent), var(--acento));} 
+.post-rl:after, .firma-rl:after {
+   background: linear-gradient(90deg, var(--accent), var(--acento));
+} 
 
-.post-rl:after, .firma-rl:after {content:"";width: 800px;height:350px;display:block;  margin-top:50px;margin-left:-75px;margin-bottom:-150px;transform:rotate(10deg);} 
+.post-rl:after, .firma-rl:after {
+   content:"";
+   width: 800px;
+   height:350px;
+   display:block;  
+   margin-top:50px;
+   margin-left:-75px;
+   margin-bottom:-150px;
+   transform:rotate(10deg);
+} 
 
 .post-rl:after, .firma-rl:after {clip-path: polygon(100% 100%, 0% 100% , 0.00% 27.56%, 1.00% 27.76%, 2.00% 28.12%, 3.00% 28.62%, 4.00% 29.26%, 5.00% 30.04%, 6.00% 30.94%, 7.00% 31.95%, 8.00% 33.08%, 9.00% 34.30%, 10.00% 35.60%, 11.00% 36.97%, 12.00% 38.40%, 13.00% 39.86%, 14.00% 41.36%, 15.00% 42.87%, 16.00% 44.37%, 17.00% 45.85%, 18.00% 47.30%, 19.00% 48.71%, 20.00% 50.05%, 21.00% 51.31%, 22.00% 52.48%, 23.00% 53.56%, 24.00% 54.52%, 25.00% 55.36%, 26.00% 56.07%, 27.00% 56.64%, 28.00% 57.07%, 29.00% 57.36%, 30.00% 57.49%, 31.00% 57.47%, 32.00% 57.30%, 33.00% 56.98%, 34.00% 56.52%, 35.00% 55.91%, 36.00% 55.17%, 37.00% 54.30%, 38.00% 53.31%, 39.00% 52.21%, 40.00% 51.02%, 41.00% 49.74%, 42.00% 48.38%, 43.00% 46.97%, 44.00% 45.51%, 45.00% 44.02%, 46.00% 42.51%, 47.00% 41.00%, 48.00% 39.51%, 49.00% 38.05%, 50.00% 36.64%, 51.00% 35.28%, 52.00% 34.00%, 53.00% 32.80%, 54.00% 31.70%, 55.00% 30.71%, 56.00% 29.84%, 57.00% 29.10%, 58.00% 28.49%, 59.00% 28.02%, 60.00% 27.70%, 61.00% 27.53%, 62.00% 27.51%, 63.00% 27.64%, 64.00% 27.92%, 65.00% 28.35%, 66.00% 28.92%, 67.00% 29.63%, 68.00% 30.47%, 69.00% 31.43%, 70.00% 32.50%, 71.00% 33.67%, 72.00% 34.94%, 73.00% 36.27%, 74.00% 37.68%, 75.00% 39.13%, 76.00% 40.61%, 77.00% 42.11%, 78.00% 43.62%, 79.00% 45.12%, 80.00% 46.58%, 81.00% 48.01%, 82.00% 49.38%, 83.00% 50.69%, 84.00% 51.91%, 85.00% 53.03%, 86.00% 54.05%, 87.00% 54.95%, 88.00% 55.73%, 89.00% 56.37%, 90.00% 56.87%, 91.00% 57.23%, 92.00% 57.44%, 93.00% 57.50%, 94.00% 57.41%, 95.00% 57.16%, 96.00% 56.77%, 97.00% 56.23%, 98.00% 55.56%, 99.00% 54.75%, 100.00% 53.82%);}
 
@@ -346,38 +357,115 @@ margin: 0px !important;
 }
 
 /*YOONIE*/
-.post-yn:after, .firma-yn:after {clip-path: path("M0,256L21.8,234.7C43.6,213,87,171,131,170.7C174.5,171,218,213,262,224C305.5,235,349,213,393,176C436.4,139,480,85,524,80C567.3,75,611,117,655,149.3C698.2,181,742,203,785,176C829.1,149,873,75,916,69.3C960,64,1004,128,1047,170.7C1090.9,213,1135,235,1178,208C1221.8,181,1265,107,1309,106.7C1352.7,107,1396,181,1418,218.7L1440,256L1440,320L1418.2,320C1396.4,320,1353,320,1309,320C1265.5,320,1222,320,1178,320C1134.5,320,1091,320,1047,320C1003.6,320,960,320,916,320C872.7,320,829,320,785,320C741.8,320,698,320,655,320C610.9,320,567,320,524,320C480,320,436,320,393,320C349.1,320,305,320,262,320C218.2,320,175,320,131,320C87.3,320,44,320,22,320L0,320Z");}
+.post-yn:after, .firma-yn:after {
+   clip-path: path("M0,256L21.8,234.7C43.6,213,87,171,131,170.7C174.5,171,218,213,262,224C305.5,235,349,213,393,176C436.4,139,480,85,524,80C567.3,75,611,117,655,149.3C698.2,181,742,203,785,176C829.1,149,873,75,916,69.3C960,64,1004,128,1047,170.7C1090.9,213,1135,235,1178,208C1221.8,181,1265,107,1309,106.7C1352.7,107,1396,181,1418,218.7L1440,256L1440,320L1418.2,320C1396.4,320,1353,320,1309,320C1265.5,320,1222,320,1178,320C1134.5,320,1091,320,1047,320C1003.6,320,960,320,916,320C872.7,320,829,320,785,320C741.8,320,698,320,655,320C610.9,320,567,320,524,320C480,320,436,320,393,320C349.1,320,305,320,262,320C218.2,320,175,320,131,320C87.3,320,44,320,22,320L0,320Z");}
 
-.post-yn:after, .firma-yn:after {content: "";display:block;width: 100%;height: 300px; background: linear-gradient(90deg, var(--acentoo), var(--acento));position: relative;}
+.post-yn:after, .firma-yn:after {
+   content: "";
+   display:block;
+   width: 100%;
+   height: 300px; 
+   background: linear-gradient(90deg, var(--acentoo), var(--acento));
+   position: relative;
+}
 
-.post-yn:alfter {margin-top:10px;}
+.post-yn:after {margin-top:15px;}
 
-.post-yn {width: 480px;margin: 0 auto;background: var(--bg3);border: 1px solid var(--gr4);border-radius: 20px;position: relative;overflow: hidden;} 
+.post-yn {
+   width: 480px;
+   margin: 0 auto;
+   background: var(--bg3);
+   border: 1px solid var(--gr4);
+   border-radius: 20px;
+   position: relative;
+   overflow: hidden;
+} 
 
 .post-yn p i {color:var(--acentoo);} 
 
-.post-yn h4 {box-sizing: border-box;padding: 30px;display: flex;justify-content: space-between;align-items: center;border-bottom: 1px dashed var(--gr4);} 
+.post-yn h4 {
+   box-sizing: border-box;
+   padding: 30px;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   border-bottom: 1px dashed var(--gr4);
+} 
 
 .day .post-yn, 
 .day .post-yn h4 {
    border-color: var(--gr3) !important;
 }
 
-.post-yn p {box-sizing: border-box;padding: 25px;text-align: justify;hyphens: auto;font-size:14px;margin-bottom:10px;}
+.post-yn p {
+   box-sizing: border-box;
+   padding: 25px;
+   text-align: justify;
+   hyphens: auto;
+   font-size:14px;
+   margin-bottom:10px;
+}
 
-.post-yn strong, .post-yn a, .post-yn strong i, .post-yn i strong {-webkit-background-clip: text !important;-webkit-text-fill-color: transparent !important;background: -webkit-linear-gradient(60deg,var(--acentoo), var(--acento));} 
-.post-yn p {font-family: Poppins;text-align: justify;padding: 30px;line-height: 18px;margin-bottom: -175px;} 
+.post-yn strong, 
+.post-yn a, 
+.post-yn strong i, 
+.post-yn i strong {
+   -webkit-background-clip: text !important;
+   -webkit-text-fill-color: transparent !important;
+   background: -webkit-linear-gradient(60deg,var(--acentoo), var(--acento));
+} 
 
-.post-yn b {font: 70px Mrs Saint Delafield;position: absolute;right: 30px;color: var(--gr2) !important;width: 80%;line-height: 20px;text-align: right;} 
+.post-yn p {
+   font-family: Poppins;
+   text-align: justify;
+   padding: 30px;
+   line-height: 18px;
+   margin-bottom: -175px;
+} 
 
-.day .post-yn b {color:var(--gr1)!important;opacity:0.3;}
-.night .post-yn, .night .post-yn h4 {border-color:var(--gr2)!important;}
+.post-yn b {
+   font: 70px Mrs Saint Delafield;
+   position: absolute;
+   right: 30px;
+   color: var(--gr2) !important;
+   width: 80%;
+   line-height: 20px;
+   text-align: right;
+} 
 
-.material-symbols-outlined {font-size:55px !important;z-index:3;} 
+.day .post-yn b {
+   color:var(--gr1)!important;
+   opacity:0.3;
+}
+.night .post-yn, .night .post-yn h4 {
+   border-color:var(--gr2)!important;
+}
+
+.material-symbols-outlined {
+   font-size:55px !important;
+   z-index:3;
+} 
 
 .post-yn h4 a {z-index:3;} 
 
-.post-yn h5 {position: absolute;z-index: 2;left: 22%;padding: 5px 15px;text-transform: uppercase;letter-spacing: 2px;bottom: 20px;background: var(--bg3);border-radius: 10px;margin: 0 auto;font-size: 10px;font-family: Poppins;width: 50%;text-align: center;font-weight:400;}
+.post-yn h5 {
+   position: absolute;
+   z-index: 2;
+   left: 22%;
+   padding: 5px 15px;
+   text-transform: uppercase;
+   letter-spacing: 2px;
+   bottom: 20px;
+   background: var(--bg3);
+   border-radius: 10px;
+   margin: 0 auto;
+   font-size: 10px;
+   font-family: Poppins;
+   width: 50%;
+   text-align: center;
+   font-weight:400;
+}
+
 .post-yn s {text-decoration-color:var(--acentoo);}
 
 
