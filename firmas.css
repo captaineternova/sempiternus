@@ -60,7 +60,7 @@ eternova ttl img {display:none;}
 .yoonie strike, .yoonie i strike, .yoonie strike i {color: var(--jun) !important;}
 
 /*HARU Y YUKI*/
-#yf u, .yoonie #yf u {color:var(--haru) !important;}
+#yf u, .yoonie #yf u, haru u {color:var(--haru) !important;}
 
 #yf strong, #yf i strong, #yf strong i,
 .post-rl #yf strong, .post-rl #yf i strong, .post-rl #yf strong i {
@@ -69,7 +69,7 @@ eternova ttl img {display:none;}
 }
 
 /*ESTILO HARU RIN Y JUN + DEGRADADOS*/
-.yoonie u, .yoonie strike, #yf u {
+.yoonie u, .yoonie strike, #yf u, haru u {
    text-decoration:none !important;
    font-weight:700 !important;
    border-bottom:none !important;
@@ -97,13 +97,13 @@ eternova ttl img {display:none;}
 
 .post-yn #yf u, .post-yn .yoonie #yf u,
 .post-rl #yf u, .post-rl .yoonie #yf u,
-.post-hs #yf u, .post-hs .yoonie #yf u
+.post-hs #yf u, .post-hs .yoonie #yf u, 
+haru u
 {
    background: linear-gradient(to right, var(--haru), hsl(from var(--haru) calc(h - 15) calc(s - 10) l));
    background-clip: text;
    color: transparent !important;
 }
-
 
 /*HYUN*/
 #hd {--accent:var(--celebridades)!important;}
