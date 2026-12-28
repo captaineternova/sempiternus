@@ -88,8 +88,8 @@ eternova ttl img {display:none;}
 
 
 .post-yn .yoonie strike, .post-yn #yf .yoonie strike, .post-yn .yoonie strike i, .post-yn #yf .yoonie strike i, .post-yn .yoonie i strike, .post-yn #yf .yoonie i strike,
-.post-rl .yoonie strike, .post-rl .yoonie span strike, .post-rl #yf .yoonie strike, .post-rl .yoonie strike i, .post-rl #yf .yoonie strike i, .post-rl .yoonie i strike, .post-rl #yf .yoonie i strike 
-{
+.post-rl .yoonie strike, .post-rl #yf .yoonie strike, .post-rl .yoonie strike i, .post-rl #yf .yoonie strike i, .post-rl .yoonie i strike, .post-rl #yf .yoonie i strike,
+.post-rl .yoonie span strike {
    background: linear-gradient(to right, var(--jun), hsl(from var(--jun) calc(h - 30) calc(s + 15) l));
    background-clip: text;
    color: transparent !important;
@@ -290,7 +290,7 @@ font-weight:800;color:var(--gr1) !important;
 display:block;
 } 
 
-.post-rl span, .post-rl datos {
+.post-rl span:not(.yoonie span), .post-rl datos {
 font-size: 10px;
 line-height: 10px;
 margin-left: 10px;
