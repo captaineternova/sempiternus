@@ -290,7 +290,7 @@ font-weight:800;color:var(--gr1) !important;
 display:block;
 } 
 
-.post-rl span:not(.yoonie span), .post-rl datos {
+.post-rl > span, .post-rl datos {
 font-size: 10px;
 line-height: 10px;
 margin-left: 10px;
