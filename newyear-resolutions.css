@@ -57,4 +57,9 @@
     width: 130px;
 }
 
-
+.ny-resol span {
+    flex: stretch;
+    text-align: center;
+    font: 35px League Script;
+    margin-top: 20px;
+}
