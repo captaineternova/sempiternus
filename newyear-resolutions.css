@@ -1,4 +1,60 @@
 /*FUENTES*/
 @import url('https://fonts.googleapis.com/css2?family=League+Script&display=swap');}
+@import url('https://pro.fontawesome.com/releases/v5.13.0/css/all.css');
 
 /*BASE*/
+.ny-resol {
+    background: var(--bckg-3);
+    padding: 28px 50px;
+    border: var(--brd);
+    border-radius: var(--brd-r);
+    margin: 10px 50px;
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    outline: 1px solid var(--ciudadanos);
+    outline-offset: -15px;
+}
+
+.ny-resol br {
+    display: none;
+}
+
+.ny-resol h4 {
+    font: 115px Montserrat;
+    text-align: center;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: -8px;
+    color: var(--bckg-1);
+    position: relative;
+    z-index: 1;
+    flex: stretch;
+}
+
+.ny-resol h4:before {
+    content: "Resolutions";
+    font: 100px League Script;
+    text-transform: lowercase;
+    position: absolute;
+    color: var(--ciudadanos);
+    z-index: 2;
+    -webkit-text-stroke: 0;
+    margin-top: 50px;
+    letter-spacing: 0px;
+    margin-left: 65px;
+}
+
+.ny-resol > div {
+    background: var(--ciudadanos);
+    color: var(--bckg-3);
+    padding: 20px;
+    height: 140px;
+    width: 130px;
+}
+
+
