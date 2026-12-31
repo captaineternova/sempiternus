@@ -110,5 +110,10 @@
     right: 10px;
 }
 
-.ny-resol #ok:after { content: "\f058"; }
-.ny-resol #fail:after { content: "\f057"; }
+.ny-resol #ok:after { 
+    content: "\f058"; 
+}
+
+.ny-resol #fail:after { 
+    content: "\f057"; 
+}
