@@ -24,7 +24,7 @@
     font: 100px League Script;
     text-transform: lowercase;
     position: absolute;
-    color: var(--ciudadanos);
+    color: var(--acentoo);
     z-index: 2;
     -webkit-text-stroke: 0;
     margin-top: 50px;
@@ -33,7 +33,7 @@
 }
 
 .ny-resol > div {
-    background: hsl(from var(--ciudadanos) calc(h + 10) s l);
+    background: hsl(from var(--acentoo) calc(h + 10) s l);
     color: var(--bckg-3);
     padding: 20px;
     height: 140px;
@@ -49,13 +49,13 @@
 }
 
 .ny-resol > div:nth-of-type(2n) {
-    background: hsl(from var(--ciudadanos) calc(h - 2) calc(s - 1) l);
+    background: hsl(from var(--acentoo) calc(h - 2) calc(s - 1) l);
     margin-top: 20px;
     margin-bottom: -20px;
 }
 
 .ny-resol > div:nth-of-type(3n) {
-    background: hsl(from var(--ciudadanos) calc(h + 20) calc(s + 1) l);
+    background: hsl(from var(--acentoo) calc(h + 20) calc(s + 1) l);
 }
 
 .ny-resol span {
@@ -64,13 +64,13 @@
     font: 25px Montserrat;
     margin-top: 20px;
     font-weight: 900;
-    color: var(--ciudadanos);
+    color: var(--acentoo);
     opacity: 0.6;
     letter-spacing: 10px;
 }
 
 .ny-resol span:before {
-    content: "Richard Lawrence";
+    content: "here we go again";
     font: 45px League Script;
     display: block;
     margin-bottom: -30px;
