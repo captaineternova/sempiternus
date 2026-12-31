@@ -3,23 +3,6 @@
 @import url('https://pro.fontawesome.com/releases/v5.13.0/css/all.css');
 
 /*BASE*/
-.newyear {
-    background: var(--bckg-3);
-    padding: 28px 50px;
-    border: var(--brd);
-    border-radius: var(--brd-r);
-    margin: 10px 50px;
-    position: relative;
-    display: flex;
-    flex-wrap: wrap;
-    align-content: center;
-    justify-content: center;
-    align-items: center;
-    gap: 10px;
-    outline: 1px solid var(--bckg-1);
-    outline-offset: -15px;
-}
-
 .ny-resol br {
     display: none;
 }
@@ -112,3 +95,20 @@
 
 .ny-resol #ok:after { content: "\f058"; }
 .ny-resol #fail:after { content: "\f057"; }
+
+.ny-resol {
+    background: var(--bckg-3);
+    padding: 28px 50px;
+    border: var(--brd);
+    border-radius: var(--brd-r);
+    margin: 10px 50px;
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    outline: 1px solid var(--bckg-1);
+    outline-offset: -15px;
+}
