@@ -112,3 +112,20 @@
     outline: 1px solid var(--bckg-1);
     outline-offset: -15px;
 }
+
+.ny-resol {
+    background: var(--bckg-3);
+    padding: 28px 50px;
+    border: var(--brd);
+    border-radius: var(--brd-r);
+    margin: 10px 50px;
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    outline: 1px solid var(--bckg-1);
+    outline-offset: -15px;
+}
